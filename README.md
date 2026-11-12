@@ -45,7 +45,7 @@ The v2 notebook was submitted after the deadline, so it doesn't count on the lea
 | `kaggle_baseline.py` | A fast, training-free baseline: blob detection plus nearest-neighbour linking |
 | `analysis/` | Dataset inspection script and summary statistics (aggregates only) |
 | `submission_repair/` | Notebook builders, inference adapter, graph output, metric adapter, v2 model and experiment code, local validation and tests |
-| `analyze_submission.py` | Sanity checks on a `submission.csv`: graph validity, edge gaps, motion percentiles |
+| `analyze_submission.py` | Sanity checks on a `submission.csv`: size, columns, row types, connected components of the tracking graph |
 
 ---
 
