@@ -1,0 +1,127 @@
+{
+  "errors": {
+    "duplicate_node_ids": 0,
+    "invalid_coordinates": 0,
+    "dangling_edges": 0,
+    "outdegree_gt2": 0,
+    "indegree_gt1": 0
+  },
+  "edge_time_gaps": {
+    "1": 128883
+  },
+  "motion_um_percentiles": {
+    "0": 0.0,
+    "25": 0.9084026158592896,
+    "50": 1.8168052317185792,
+    "75": 2.7252078475778685,
+    "90": 4.1429533547941375,
+    "95": 5.343384490423649,
+    "99": 8.384905522723557,
+    "100": 60.758487061479734
+  },
+  "labeled_nodes_per_frame_percentiles": [
+    0.0,
+    2.0,
+    6.0,
+    10.0,
+    33.0
+  ],
+  "divisions_total": 151,
+  "videos_without_divisions": 112,
+  "frames_labeled_range": [
+    40,
+    100
+  ],
+  "44b6": {
+    "divisions": 26
+  },
+  "6bba": {
+    "divisions": 125
+  },
+  "image_samples": [
+    {
+      "dataset": "44b6_95029e92",
+      "percentiles": [
+        3.0,
+        19.0,
+        52.0,
+        171.0,
+        367.0,
+        646.0,
+        989.0
+      ],
+      "zero_fraction": 0.0
+    },
+    {
+      "dataset": "44b6_40c45f5a",
+      "percentiles": [
+        19.0,
+        53.0,
+        860.0,
+        2729.0,
+        3411.0,
+        4123.0,
+        6539.0
+      ],
+      "zero_fraction": 0.0
+    },
+    {
+      "dataset": "44b6_18ced818",
+      "percentiles": [
+        44.0,
+        98.0,
+        1125.0,
+        1926.0,
+        2307.0,
+        2756.0,
+        3844.0
+      ],
+      "zero_fraction": 0.0
+    },
+    {
+      "dataset": "6bba_2540cd90",
+      "percentiles": [
+        0.0,
+        8.0,
+        45.0,
+        157.0,
+        545.9699999997392,
+        1117.0,
+        1742.0
+      ],
+      "zero_fraction": 2.384185791015625e-07
+    },
+    {
+      "dataset": "6bba_20852818",
+      "percentiles": [
+        7.0,
+        30.0,
+        66.0,
+        255.0,
+        523.0,
+        892.0,
+        1705.0
+      ],
+      "zero_fraction": 0.0
+    },
+    {
+      "dataset": "6bba_05db0fb1",
+      "percentiles": [
+        67.0,
+        134.0,
+        955.0,
+        1768.0,
+        2247.0,
+        2855.0,
+        4177.0
+      ],
+      "zero_fraction": 0.0
+    }
+  ],
+  "test_identical_to_train": {
+    "44b6_0113de3b": true,
+    "6bba_05db0fb1": true,
+    "44b6_0b24845f": true,
+    "6bba_05b6850b": true
+  }
+}

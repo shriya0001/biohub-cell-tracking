@@ -1,0 +1,1395 @@
+[
+  {
+    "dataset": "44b6_0113de3b",
+    "embryo": "44b6",
+    "nodes": 52,
+    "edges": 50,
+    "estimated_nodes": 25755
+  },
+  {
+    "dataset": "44b6_0b24845f",
+    "embryo": "44b6",
+    "nodes": 51,
+    "edges": 49,
+    "estimated_nodes": 32795
+  },
+  {
+    "dataset": "44b6_0c582fdc",
+    "embryo": "44b6",
+    "nodes": 71,
+    "edges": 70,
+    "estimated_nodes": 27958
+  },
+  {
+    "dataset": "44b6_0db75fae",
+    "embryo": "44b6",
+    "nodes": 157,
+    "edges": 151,
+    "estimated_nodes": 15335
+  },
+  {
+    "dataset": "44b6_12dfb391",
+    "embryo": "44b6",
+    "nodes": 788,
+    "edges": 773,
+    "estimated_nodes": 58672
+  },
+  {
+    "dataset": "44b6_144b256d",
+    "embryo": "44b6",
+    "nodes": 121,
+    "edges": 119,
+    "estimated_nodes": 65376
+  },
+  {
+    "dataset": "44b6_1574802b",
+    "embryo": "44b6",
+    "nodes": 155,
+    "edges": 153,
+    "estimated_nodes": 17677
+  },
+  {
+    "dataset": "44b6_18ced818",
+    "embryo": "44b6",
+    "nodes": 100,
+    "edges": 99,
+    "estimated_nodes": 78644
+  },
+  {
+    "dataset": "44b6_1d530831",
+    "embryo": "44b6",
+    "nodes": 276,
+    "edges": 271,
+    "estimated_nodes": 35825
+  },
+  {
+    "dataset": "44b6_24264f12",
+    "embryo": "44b6",
+    "nodes": 230,
+    "edges": 221,
+    "estimated_nodes": 26353
+  },
+  {
+    "dataset": "44b6_267148e4",
+    "embryo": "44b6",
+    "nodes": 280,
+    "edges": 277,
+    "estimated_nodes": 19130
+  },
+  {
+    "dataset": "44b6_2a2eff9f",
+    "embryo": "44b6",
+    "nodes": 214,
+    "edges": 210,
+    "estimated_nodes": 56367
+  },
+  {
+    "dataset": "44b6_2f31fc2f",
+    "embryo": "44b6",
+    "nodes": 89,
+    "edges": 85,
+    "estimated_nodes": 24368
+  },
+  {
+    "dataset": "44b6_33b596bf",
+    "embryo": "44b6",
+    "nodes": 50,
+    "edges": 49,
+    "estimated_nodes": 23330
+  },
+  {
+    "dataset": "44b6_341df25f",
+    "embryo": "44b6",
+    "nodes": 216,
+    "edges": 209,
+    "estimated_nodes": 7436
+  },
+  {
+    "dataset": "44b6_3a861e03",
+    "embryo": "44b6",
+    "nodes": 935,
+    "edges": 919,
+    "estimated_nodes": 40546
+  },
+  {
+    "dataset": "44b6_3bb3690f",
+    "embryo": "44b6",
+    "nodes": 400,
+    "edges": 396,
+    "estimated_nodes": 31937
+  },
+  {
+    "dataset": "44b6_40c45f5a",
+    "embryo": "44b6",
+    "nodes": 200,
+    "edges": 198,
+    "estimated_nodes": 32681
+  },
+  {
+    "dataset": "44b6_415c0a3a",
+    "embryo": "44b6",
+    "nodes": 331,
+    "edges": 322,
+    "estimated_nodes": 57292
+  },
+  {
+    "dataset": "44b6_53f95252",
+    "embryo": "44b6",
+    "nodes": 70,
+    "edges": 68,
+    "estimated_nodes": 38715
+  },
+  {
+    "dataset": "44b6_551a5dba",
+    "embryo": "44b6",
+    "nodes": 228,
+    "edges": 224,
+    "estimated_nodes": 57627
+  },
+  {
+    "dataset": "44b6_5740d24b",
+    "embryo": "44b6",
+    "nodes": 173,
+    "edges": 170,
+    "estimated_nodes": 19730
+  },
+  {
+    "dataset": "44b6_587a1e22",
+    "embryo": "44b6",
+    "nodes": 381,
+    "edges": 371,
+    "estimated_nodes": 18137
+  },
+  {
+    "dataset": "44b6_5f15d135",
+    "embryo": "44b6",
+    "nodes": 278,
+    "edges": 273,
+    "estimated_nodes": 29519
+  },
+  {
+    "dataset": "44b6_668e0cc7",
+    "embryo": "44b6",
+    "nodes": 643,
+    "edges": 631,
+    "estimated_nodes": 39701
+  },
+  {
+    "dataset": "44b6_66f9292d",
+    "embryo": "44b6",
+    "nodes": 200,
+    "edges": 198,
+    "estimated_nodes": 52710
+  },
+  {
+    "dataset": "44b6_706092f0",
+    "embryo": "44b6",
+    "nodes": 118,
+    "edges": 117,
+    "estimated_nodes": 69898
+  },
+  {
+    "dataset": "44b6_71a4179f",
+    "embryo": "44b6",
+    "nodes": 121,
+    "edges": 119,
+    "estimated_nodes": 67688
+  },
+  {
+    "dataset": "44b6_74d0c52e",
+    "embryo": "44b6",
+    "nodes": 140,
+    "edges": 139,
+    "estimated_nodes": 15090
+  },
+  {
+    "dataset": "44b6_7a302da0",
+    "embryo": "44b6",
+    "nodes": 516,
+    "edges": 507,
+    "estimated_nodes": 66858
+  },
+  {
+    "dataset": "44b6_7e557709",
+    "embryo": "44b6",
+    "nodes": 570,
+    "edges": 560,
+    "estimated_nodes": 56060
+  },
+  {
+    "dataset": "44b6_808952d6",
+    "embryo": "44b6",
+    "nodes": 181,
+    "edges": 179,
+    "estimated_nodes": 15742
+  },
+  {
+    "dataset": "44b6_81c256f0",
+    "embryo": "44b6",
+    "nodes": 199,
+    "edges": 197,
+    "estimated_nodes": 10052
+  },
+  {
+    "dataset": "44b6_87bba6c4",
+    "embryo": "44b6",
+    "nodes": 153,
+    "edges": 149,
+    "estimated_nodes": 28102
+  },
+  {
+    "dataset": "44b6_8cc6506c",
+    "embryo": "44b6",
+    "nodes": 400,
+    "edges": 396,
+    "estimated_nodes": 32172
+  },
+  {
+    "dataset": "44b6_8f5ab931",
+    "embryo": "44b6",
+    "nodes": 616,
+    "edges": 604,
+    "estimated_nodes": 27571
+  },
+  {
+    "dataset": "44b6_8f9ecab4",
+    "embryo": "44b6",
+    "nodes": 374,
+    "edges": 370,
+    "estimated_nodes": 74833
+  },
+  {
+    "dataset": "44b6_90724892",
+    "embryo": "44b6",
+    "nodes": 105,
+    "edges": 103,
+    "estimated_nodes": 25532
+  },
+  {
+    "dataset": "44b6_949adeb1",
+    "embryo": "44b6",
+    "nodes": 388,
+    "edges": 378,
+    "estimated_nodes": 37179
+  },
+  {
+    "dataset": "44b6_95029e92",
+    "embryo": "44b6",
+    "nodes": 200,
+    "edges": 198,
+    "estimated_nodes": 5161
+  },
+  {
+    "dataset": "44b6_97725144",
+    "embryo": "44b6",
+    "nodes": 225,
+    "edges": 221,
+    "estimated_nodes": 35774
+  },
+  {
+    "dataset": "44b6_996155de",
+    "embryo": "44b6",
+    "nodes": 380,
+    "edges": 377,
+    "estimated_nodes": 7573
+  },
+  {
+    "dataset": "44b6_9be80b04",
+    "embryo": "44b6",
+    "nodes": 222,
+    "edges": 220,
+    "estimated_nodes": 57877
+  },
+  {
+    "dataset": "44b6_9bfa6a0a",
+    "embryo": "44b6",
+    "nodes": 264,
+    "edges": 259,
+    "estimated_nodes": 64308
+  },
+  {
+    "dataset": "44b6_a21120c2",
+    "embryo": "44b6",
+    "nodes": 296,
+    "edges": 286,
+    "estimated_nodes": 23040
+  },
+  {
+    "dataset": "44b6_a2bb48bb",
+    "embryo": "44b6",
+    "nodes": 416,
+    "edges": 410,
+    "estimated_nodes": 60613
+  },
+  {
+    "dataset": "44b6_aaf8b0ea",
+    "embryo": "44b6",
+    "nodes": 209,
+    "edges": 206,
+    "estimated_nodes": 22099
+  },
+  {
+    "dataset": "44b6_abf82518",
+    "embryo": "44b6",
+    "nodes": 96,
+    "edges": 94,
+    "estimated_nodes": 27604
+  },
+  {
+    "dataset": "44b6_b2c44266",
+    "embryo": "44b6",
+    "nodes": 170,
+    "edges": 168,
+    "estimated_nodes": 59729
+  },
+  {
+    "dataset": "44b6_c15fded2",
+    "embryo": "44b6",
+    "nodes": 104,
+    "edges": 102,
+    "estimated_nodes": 20585
+  },
+  {
+    "dataset": "44b6_c50204e0",
+    "embryo": "44b6",
+    "nodes": 333,
+    "edges": 325,
+    "estimated_nodes": 47078
+  },
+  {
+    "dataset": "44b6_c771cb04",
+    "embryo": "44b6",
+    "nodes": 227,
+    "edges": 223,
+    "estimated_nodes": 53345
+  },
+  {
+    "dataset": "44b6_c8e2a523",
+    "embryo": "44b6",
+    "nodes": 168,
+    "edges": 164,
+    "estimated_nodes": 33144
+  },
+  {
+    "dataset": "44b6_c96cfa10",
+    "embryo": "44b6",
+    "nodes": 629,
+    "edges": 616,
+    "estimated_nodes": 46236
+  },
+  {
+    "dataset": "44b6_cf2536e8",
+    "embryo": "44b6",
+    "nodes": 76,
+    "edges": 75,
+    "estimated_nodes": 57565
+  },
+  {
+    "dataset": "44b6_cf8fed6b",
+    "embryo": "44b6",
+    "nodes": 191,
+    "edges": 188,
+    "estimated_nodes": 43729
+  },
+  {
+    "dataset": "44b6_d29c9ab2",
+    "embryo": "44b6",
+    "nodes": 1353,
+    "edges": 1328,
+    "estimated_nodes": 38055
+  },
+  {
+    "dataset": "44b6_d2f34f90",
+    "embryo": "44b6",
+    "nodes": 283,
+    "edges": 281,
+    "estimated_nodes": 24074
+  },
+  {
+    "dataset": "44b6_d5e7d891",
+    "embryo": "44b6",
+    "nodes": 906,
+    "edges": 893,
+    "estimated_nodes": 44848
+  },
+  {
+    "dataset": "44b6_d754aa59",
+    "embryo": "44b6",
+    "nodes": 72,
+    "edges": 70,
+    "estimated_nodes": 5171
+  },
+  {
+    "dataset": "44b6_d78e09d9",
+    "embryo": "44b6",
+    "nodes": 463,
+    "edges": 451,
+    "estimated_nodes": 22259
+  },
+  {
+    "dataset": "44b6_db3c847b",
+    "embryo": "44b6",
+    "nodes": 165,
+    "edges": 162,
+    "estimated_nodes": 15023
+  },
+  {
+    "dataset": "44b6_ddf577ad",
+    "embryo": "44b6",
+    "nodes": 659,
+    "edges": 647,
+    "estimated_nodes": 53492
+  },
+  {
+    "dataset": "44b6_deabac95",
+    "embryo": "44b6",
+    "nodes": 126,
+    "edges": 124,
+    "estimated_nodes": 13989
+  },
+  {
+    "dataset": "44b6_e28840c6",
+    "embryo": "44b6",
+    "nodes": 311,
+    "edges": 309,
+    "estimated_nodes": 74686
+  },
+  {
+    "dataset": "44b6_e29f0176",
+    "embryo": "44b6",
+    "nodes": 51,
+    "edges": 50,
+    "estimated_nodes": 12969
+  },
+  {
+    "dataset": "44b6_e31261b4",
+    "embryo": "44b6",
+    "nodes": 116,
+    "edges": 113,
+    "estimated_nodes": 72856
+  },
+  {
+    "dataset": "44b6_e35b117d",
+    "embryo": "44b6",
+    "nodes": 270,
+    "edges": 266,
+    "estimated_nodes": 28641
+  },
+  {
+    "dataset": "44b6_e57ff5c6",
+    "embryo": "44b6",
+    "nodes": 193,
+    "edges": 186,
+    "estimated_nodes": 20314
+  },
+  {
+    "dataset": "44b6_eb2880fc",
+    "embryo": "44b6",
+    "nodes": 390,
+    "edges": 379,
+    "estimated_nodes": 48084
+  },
+  {
+    "dataset": "44b6_f28707c6",
+    "embryo": "44b6",
+    "nodes": 63,
+    "edges": 61,
+    "estimated_nodes": 18656
+  },
+  {
+    "dataset": "6bba_05b6850b",
+    "embryo": "6bba",
+    "nodes": 861,
+    "edges": 845,
+    "estimated_nodes": 6362
+  },
+  {
+    "dataset": "6bba_05db0fb1",
+    "embryo": "6bba",
+    "nodes": 1229,
+    "edges": 1183,
+    "estimated_nodes": 69800
+  },
+  {
+    "dataset": "6bba_062c8d37",
+    "embryo": "6bba",
+    "nodes": 930,
+    "edges": 898,
+    "estimated_nodes": 6030
+  },
+  {
+    "dataset": "6bba_07477033",
+    "embryo": "6bba",
+    "nodes": 613,
+    "edges": 602,
+    "estimated_nodes": 4836
+  },
+  {
+    "dataset": "6bba_07e24132",
+    "embryo": "6bba",
+    "nodes": 359,
+    "edges": 345,
+    "estimated_nodes": 21485
+  },
+  {
+    "dataset": "6bba_085bf656",
+    "embryo": "6bba",
+    "nodes": 1198,
+    "edges": 1168,
+    "estimated_nodes": 8463
+  },
+  {
+    "dataset": "6bba_09961292",
+    "embryo": "6bba",
+    "nodes": 1950,
+    "edges": 1871,
+    "estimated_nodes": 31117
+  },
+  {
+    "dataset": "6bba_0c7fa718",
+    "embryo": "6bba",
+    "nodes": 704,
+    "edges": 659,
+    "estimated_nodes": 13650
+  },
+  {
+    "dataset": "6bba_0e7c0d07",
+    "embryo": "6bba",
+    "nodes": 209,
+    "edges": 198,
+    "estimated_nodes": 22467
+  },
+  {
+    "dataset": "6bba_12665c0e",
+    "embryo": "6bba",
+    "nodes": 1036,
+    "edges": 998,
+    "estimated_nodes": 8314
+  },
+  {
+    "dataset": "6bba_13f19531",
+    "embryo": "6bba",
+    "nodes": 737,
+    "edges": 704,
+    "estimated_nodes": 5773
+  },
+  {
+    "dataset": "6bba_15403b9a",
+    "embryo": "6bba",
+    "nodes": 758,
+    "edges": 729,
+    "estimated_nodes": 6889
+  },
+  {
+    "dataset": "6bba_1d0d8384",
+    "embryo": "6bba",
+    "nodes": 1438,
+    "edges": 1365,
+    "estimated_nodes": 17909
+  },
+  {
+    "dataset": "6bba_1ebfb80d",
+    "embryo": "6bba",
+    "nodes": 745,
+    "edges": 719,
+    "estimated_nodes": 11558
+  },
+  {
+    "dataset": "6bba_1f58c2f6",
+    "embryo": "6bba",
+    "nodes": 317,
+    "edges": 299,
+    "estimated_nodes": 28903
+  },
+  {
+    "dataset": "6bba_207c6aaf",
+    "embryo": "6bba",
+    "nodes": 475,
+    "edges": 450,
+    "estimated_nodes": 11999
+  },
+  {
+    "dataset": "6bba_20852818",
+    "embryo": "6bba",
+    "nodes": 952,
+    "edges": 909,
+    "estimated_nodes": 9758
+  },
+  {
+    "dataset": "6bba_2312ac41",
+    "embryo": "6bba",
+    "nodes": 1156,
+    "edges": 1132,
+    "estimated_nodes": 11950
+  },
+  {
+    "dataset": "6bba_23af9eeb",
+    "embryo": "6bba",
+    "nodes": 513,
+    "edges": 499,
+    "estimated_nodes": 4450
+  },
+  {
+    "dataset": "6bba_2540cd90",
+    "embryo": "6bba",
+    "nodes": 529,
+    "edges": 523,
+    "estimated_nodes": 3783
+  },
+  {
+    "dataset": "6bba_2646afc7",
+    "embryo": "6bba",
+    "nodes": 738,
+    "edges": 721,
+    "estimated_nodes": 5495
+  },
+  {
+    "dataset": "6bba_268e1230",
+    "embryo": "6bba",
+    "nodes": 641,
+    "edges": 609,
+    "estimated_nodes": 5107
+  },
+  {
+    "dataset": "6bba_2819ca14",
+    "embryo": "6bba",
+    "nodes": 986,
+    "edges": 949,
+    "estimated_nodes": 5534
+  },
+  {
+    "dataset": "6bba_283bf9f1",
+    "embryo": "6bba",
+    "nodes": 1342,
+    "edges": 1288,
+    "estimated_nodes": 20861
+  },
+  {
+    "dataset": "6bba_312f0dc3",
+    "embryo": "6bba",
+    "nodes": 520,
+    "edges": 500,
+    "estimated_nodes": 9963
+  },
+  {
+    "dataset": "6bba_32db13fc",
+    "embryo": "6bba",
+    "nodes": 862,
+    "edges": 811,
+    "estimated_nodes": 38705
+  },
+  {
+    "dataset": "6bba_337b1b3a",
+    "embryo": "6bba",
+    "nodes": 1272,
+    "edges": 1213,
+    "estimated_nodes": 30480
+  },
+  {
+    "dataset": "6bba_372c8cb8",
+    "embryo": "6bba",
+    "nodes": 1036,
+    "edges": 1007,
+    "estimated_nodes": 7021
+  },
+  {
+    "dataset": "6bba_3a1849c2",
+    "embryo": "6bba",
+    "nodes": 1173,
+    "edges": 1142,
+    "estimated_nodes": 7003
+  },
+  {
+    "dataset": "6bba_3abfe10a",
+    "embryo": "6bba",
+    "nodes": 997,
+    "edges": 935,
+    "estimated_nodes": 52065
+  },
+  {
+    "dataset": "6bba_3c5691b6",
+    "embryo": "6bba",
+    "nodes": 765,
+    "edges": 746,
+    "estimated_nodes": 6258
+  },
+  {
+    "dataset": "6bba_3db54e20",
+    "embryo": "6bba",
+    "nodes": 502,
+    "edges": 474,
+    "estimated_nodes": 23236
+  },
+  {
+    "dataset": "6bba_3fda6b25",
+    "embryo": "6bba",
+    "nodes": 1207,
+    "edges": 1179,
+    "estimated_nodes": 9842
+  },
+  {
+    "dataset": "6bba_43fea39d",
+    "embryo": "6bba",
+    "nodes": 910,
+    "edges": 880,
+    "estimated_nodes": 5748
+  },
+  {
+    "dataset": "6bba_474be664",
+    "embryo": "6bba",
+    "nodes": 292,
+    "edges": 286,
+    "estimated_nodes": 28293
+  },
+  {
+    "dataset": "6bba_48816121",
+    "embryo": "6bba",
+    "nodes": 935,
+    "edges": 918,
+    "estimated_nodes": 23965
+  },
+  {
+    "dataset": "6bba_4aa14c89",
+    "embryo": "6bba",
+    "nodes": 707,
+    "edges": 681,
+    "estimated_nodes": 6787
+  },
+  {
+    "dataset": "6bba_4f99ce20",
+    "embryo": "6bba",
+    "nodes": 1057,
+    "edges": 1010,
+    "estimated_nodes": 5965
+  },
+  {
+    "dataset": "6bba_4ffd3da3",
+    "embryo": "6bba",
+    "nodes": 706,
+    "edges": 689,
+    "estimated_nodes": 17637
+  },
+  {
+    "dataset": "6bba_55b7eebe",
+    "embryo": "6bba",
+    "nodes": 705,
+    "edges": 688,
+    "estimated_nodes": 5257
+  },
+  {
+    "dataset": "6bba_55c70843",
+    "embryo": "6bba",
+    "nodes": 490,
+    "edges": 467,
+    "estimated_nodes": 35415
+  },
+  {
+    "dataset": "6bba_57b7cc1e",
+    "embryo": "6bba",
+    "nodes": 1659,
+    "edges": 1592,
+    "estimated_nodes": 65511
+  },
+  {
+    "dataset": "6bba_5a4d9360",
+    "embryo": "6bba",
+    "nodes": 747,
+    "edges": 722,
+    "estimated_nodes": 5976
+  },
+  {
+    "dataset": "6bba_5b28472a",
+    "embryo": "6bba",
+    "nodes": 737,
+    "edges": 724,
+    "estimated_nodes": 5802
+  },
+  {
+    "dataset": "6bba_5c039895",
+    "embryo": "6bba",
+    "nodes": 1174,
+    "edges": 1145,
+    "estimated_nodes": 8570
+  },
+  {
+    "dataset": "6bba_5c824876",
+    "embryo": "6bba",
+    "nodes": 1170,
+    "edges": 1130,
+    "estimated_nodes": 24647
+  },
+  {
+    "dataset": "6bba_5dfe9ad1",
+    "embryo": "6bba",
+    "nodes": 1542,
+    "edges": 1487,
+    "estimated_nodes": 26913
+  },
+  {
+    "dataset": "6bba_5f89039d",
+    "embryo": "6bba",
+    "nodes": 904,
+    "edges": 885,
+    "estimated_nodes": 4611
+  },
+  {
+    "dataset": "6bba_61dd1e0d",
+    "embryo": "6bba",
+    "nodes": 558,
+    "edges": 543,
+    "estimated_nodes": 10128
+  },
+  {
+    "dataset": "6bba_61ecbe65",
+    "embryo": "6bba",
+    "nodes": 640,
+    "edges": 614,
+    "estimated_nodes": 5774
+  },
+  {
+    "dataset": "6bba_6321a359",
+    "embryo": "6bba",
+    "nodes": 827,
+    "edges": 798,
+    "estimated_nodes": 4821
+  },
+  {
+    "dataset": "6bba_6479435d",
+    "embryo": "6bba",
+    "nodes": 617,
+    "edges": 580,
+    "estimated_nodes": 23453
+  },
+  {
+    "dataset": "6bba_67ebd073",
+    "embryo": "6bba",
+    "nodes": 462,
+    "edges": 438,
+    "estimated_nodes": 16061
+  },
+  {
+    "dataset": "6bba_6ca87370",
+    "embryo": "6bba",
+    "nodes": 1081,
+    "edges": 1052,
+    "estimated_nodes": 7195
+  },
+  {
+    "dataset": "6bba_6db0e9b4",
+    "embryo": "6bba",
+    "nodes": 449,
+    "edges": 440,
+    "estimated_nodes": 28435
+  },
+  {
+    "dataset": "6bba_6feb10f0",
+    "embryo": "6bba",
+    "nodes": 1368,
+    "edges": 1343,
+    "estimated_nodes": 8862
+  },
+  {
+    "dataset": "6bba_6feeb0b1",
+    "embryo": "6bba",
+    "nodes": 1389,
+    "edges": 1343,
+    "estimated_nodes": 7518
+  },
+  {
+    "dataset": "6bba_705ec2c9",
+    "embryo": "6bba",
+    "nodes": 596,
+    "edges": 562,
+    "estimated_nodes": 5600
+  },
+  {
+    "dataset": "6bba_718b21f9",
+    "embryo": "6bba",
+    "nodes": 661,
+    "edges": 652,
+    "estimated_nodes": 4306
+  },
+  {
+    "dataset": "6bba_74686d6a",
+    "embryo": "6bba",
+    "nodes": 586,
+    "edges": 576,
+    "estimated_nodes": 29803
+  },
+  {
+    "dataset": "6bba_767a1e17",
+    "embryo": "6bba",
+    "nodes": 718,
+    "edges": 658,
+    "estimated_nodes": 47714
+  },
+  {
+    "dataset": "6bba_76db78c1",
+    "embryo": "6bba",
+    "nodes": 617,
+    "edges": 604,
+    "estimated_nodes": 4855
+  },
+  {
+    "dataset": "6bba_784a78c9",
+    "embryo": "6bba",
+    "nodes": 1788,
+    "edges": 1739,
+    "estimated_nodes": 13096
+  },
+  {
+    "dataset": "6bba_786893ac",
+    "embryo": "6bba",
+    "nodes": 1465,
+    "edges": 1395,
+    "estimated_nodes": 58979
+  },
+  {
+    "dataset": "6bba_789f8168",
+    "embryo": "6bba",
+    "nodes": 713,
+    "edges": 681,
+    "estimated_nodes": 10676
+  },
+  {
+    "dataset": "6bba_78a7bd97",
+    "embryo": "6bba",
+    "nodes": 886,
+    "edges": 832,
+    "estimated_nodes": 40613
+  },
+  {
+    "dataset": "6bba_7af54fde",
+    "embryo": "6bba",
+    "nodes": 1131,
+    "edges": 1092,
+    "estimated_nodes": 9624
+  },
+  {
+    "dataset": "6bba_7b5d3b2c",
+    "embryo": "6bba",
+    "nodes": 565,
+    "edges": 555,
+    "estimated_nodes": 5780
+  },
+  {
+    "dataset": "6bba_7d3058ae",
+    "embryo": "6bba",
+    "nodes": 1200,
+    "edges": 1173,
+    "estimated_nodes": 7611
+  },
+  {
+    "dataset": "6bba_7f87b3d8",
+    "embryo": "6bba",
+    "nodes": 1000,
+    "edges": 934,
+    "estimated_nodes": 10581
+  },
+  {
+    "dataset": "6bba_80d12824",
+    "embryo": "6bba",
+    "nodes": 680,
+    "edges": 654,
+    "estimated_nodes": 9021
+  },
+  {
+    "dataset": "6bba_825bd1c6",
+    "embryo": "6bba",
+    "nodes": 968,
+    "edges": 930,
+    "estimated_nodes": 7586
+  },
+  {
+    "dataset": "6bba_87289e13",
+    "embryo": "6bba",
+    "nodes": 724,
+    "edges": 699,
+    "estimated_nodes": 14966
+  },
+  {
+    "dataset": "6bba_8b7818bf",
+    "embryo": "6bba",
+    "nodes": 741,
+    "edges": 725,
+    "estimated_nodes": 5828
+  },
+  {
+    "dataset": "6bba_907271db",
+    "embryo": "6bba",
+    "nodes": 945,
+    "edges": 921,
+    "estimated_nodes": 7306
+  },
+  {
+    "dataset": "6bba_91951b3a",
+    "embryo": "6bba",
+    "nodes": 1188,
+    "edges": 1148,
+    "estimated_nodes": 11907
+  },
+  {
+    "dataset": "6bba_96833384",
+    "embryo": "6bba",
+    "nodes": 758,
+    "edges": 721,
+    "estimated_nodes": 4869
+  },
+  {
+    "dataset": "6bba_969618f6",
+    "embryo": "6bba",
+    "nodes": 679,
+    "edges": 658,
+    "estimated_nodes": 13888
+  },
+  {
+    "dataset": "6bba_971fa5e0",
+    "embryo": "6bba",
+    "nodes": 792,
+    "edges": 767,
+    "estimated_nodes": 5609
+  },
+  {
+    "dataset": "6bba_9a41d029",
+    "embryo": "6bba",
+    "nodes": 1401,
+    "edges": 1353,
+    "estimated_nodes": 18231
+  },
+  {
+    "dataset": "6bba_9e23430b",
+    "embryo": "6bba",
+    "nodes": 914,
+    "edges": 891,
+    "estimated_nodes": 7708
+  },
+  {
+    "dataset": "6bba_a5e926bb",
+    "embryo": "6bba",
+    "nodes": 741,
+    "edges": 698,
+    "estimated_nodes": 8440
+  },
+  {
+    "dataset": "6bba_a90a0b9c",
+    "embryo": "6bba",
+    "nodes": 1147,
+    "edges": 1112,
+    "estimated_nodes": 36896
+  },
+  {
+    "dataset": "6bba_ab78413d",
+    "embryo": "6bba",
+    "nodes": 1179,
+    "edges": 1138,
+    "estimated_nodes": 9241
+  },
+  {
+    "dataset": "6bba_acd782a8",
+    "embryo": "6bba",
+    "nodes": 356,
+    "edges": 330,
+    "estimated_nodes": 19710
+  },
+  {
+    "dataset": "6bba_ae82a791",
+    "embryo": "6bba",
+    "nodes": 1495,
+    "edges": 1471,
+    "estimated_nodes": 7403
+  },
+  {
+    "dataset": "6bba_aeee7805",
+    "embryo": "6bba",
+    "nodes": 795,
+    "edges": 768,
+    "estimated_nodes": 5034
+  },
+  {
+    "dataset": "6bba_af149c94",
+    "embryo": "6bba",
+    "nodes": 1350,
+    "edges": 1317,
+    "estimated_nodes": 8933
+  },
+  {
+    "dataset": "6bba_afb141ff",
+    "embryo": "6bba",
+    "nodes": 654,
+    "edges": 626,
+    "estimated_nodes": 6054
+  },
+  {
+    "dataset": "6bba_b1ae37b9",
+    "embryo": "6bba",
+    "nodes": 612,
+    "edges": 579,
+    "estimated_nodes": 24298
+  },
+  {
+    "dataset": "6bba_b204cac7",
+    "embryo": "6bba",
+    "nodes": 826,
+    "edges": 811,
+    "estimated_nodes": 5092
+  },
+  {
+    "dataset": "6bba_b329af44",
+    "embryo": "6bba",
+    "nodes": 1316,
+    "edges": 1268,
+    "estimated_nodes": 62465
+  },
+  {
+    "dataset": "6bba_b693381b",
+    "embryo": "6bba",
+    "nodes": 983,
+    "edges": 935,
+    "estimated_nodes": 5558
+  },
+  {
+    "dataset": "6bba_bb9f20c3",
+    "embryo": "6bba",
+    "nodes": 1925,
+    "edges": 1879,
+    "estimated_nodes": 23071
+  },
+  {
+    "dataset": "6bba_bbb708ca",
+    "embryo": "6bba",
+    "nodes": 892,
+    "edges": 861,
+    "estimated_nodes": 6785
+  },
+  {
+    "dataset": "6bba_c27cba08",
+    "embryo": "6bba",
+    "nodes": 517,
+    "edges": 493,
+    "estimated_nodes": 6445
+  },
+  {
+    "dataset": "6bba_c328f2fd",
+    "embryo": "6bba",
+    "nodes": 511,
+    "edges": 500,
+    "estimated_nodes": 31228
+  },
+  {
+    "dataset": "6bba_c73a1d11",
+    "embryo": "6bba",
+    "nodes": 737,
+    "edges": 710,
+    "estimated_nodes": 16315
+  },
+  {
+    "dataset": "6bba_cdcfe533",
+    "embryo": "6bba",
+    "nodes": 1419,
+    "edges": 1348,
+    "estimated_nodes": 29785
+  },
+  {
+    "dataset": "6bba_cf35214c",
+    "embryo": "6bba",
+    "nodes": 842,
+    "edges": 817,
+    "estimated_nodes": 34890
+  },
+  {
+    "dataset": "6bba_cff5865f",
+    "embryo": "6bba",
+    "nodes": 1571,
+    "edges": 1501,
+    "estimated_nodes": 46362
+  },
+  {
+    "dataset": "6bba_d0fc38b5",
+    "embryo": "6bba",
+    "nodes": 835,
+    "edges": 813,
+    "estimated_nodes": 6111
+  },
+  {
+    "dataset": "6bba_d1acb6ff",
+    "embryo": "6bba",
+    "nodes": 681,
+    "edges": 643,
+    "estimated_nodes": 14719
+  },
+  {
+    "dataset": "6bba_d2b9fc0c",
+    "embryo": "6bba",
+    "nodes": 944,
+    "edges": 921,
+    "estimated_nodes": 20178
+  },
+  {
+    "dataset": "6bba_d3da753b",
+    "embryo": "6bba",
+    "nodes": 887,
+    "edges": 857,
+    "estimated_nodes": 17246
+  },
+  {
+    "dataset": "6bba_d5eae175",
+    "embryo": "6bba",
+    "nodes": 528,
+    "edges": 519,
+    "estimated_nodes": 4519
+  },
+  {
+    "dataset": "6bba_d6ecebbb",
+    "embryo": "6bba",
+    "nodes": 886,
+    "edges": 862,
+    "estimated_nodes": 5359
+  },
+  {
+    "dataset": "6bba_d82a4fc6",
+    "embryo": "6bba",
+    "nodes": 545,
+    "edges": 530,
+    "estimated_nodes": 27716
+  },
+  {
+    "dataset": "6bba_debd7bfa",
+    "embryo": "6bba",
+    "nodes": 766,
+    "edges": 729,
+    "estimated_nodes": 11807
+  },
+  {
+    "dataset": "6bba_df673a83",
+    "embryo": "6bba",
+    "nodes": 668,
+    "edges": 654,
+    "estimated_nodes": 19239
+  },
+  {
+    "dataset": "6bba_e16ffc58",
+    "embryo": "6bba",
+    "nodes": 964,
+    "edges": 942,
+    "estimated_nodes": 6367
+  },
+  {
+    "dataset": "6bba_e5e44988",
+    "embryo": "6bba",
+    "nodes": 666,
+    "edges": 634,
+    "estimated_nodes": 5615
+  },
+  {
+    "dataset": "6bba_ebdf3b34",
+    "embryo": "6bba",
+    "nodes": 847,
+    "edges": 803,
+    "estimated_nodes": 56847
+  },
+  {
+    "dataset": "6bba_ebff6e76",
+    "embryo": "6bba",
+    "nodes": 1318,
+    "edges": 1264,
+    "estimated_nodes": 41596
+  },
+  {
+    "dataset": "6bba_ed9377fd",
+    "embryo": "6bba",
+    "nodes": 531,
+    "edges": 508,
+    "estimated_nodes": 4443
+  },
+  {
+    "dataset": "6bba_edf14583",
+    "embryo": "6bba",
+    "nodes": 801,
+    "edges": 760,
+    "estimated_nodes": 59242
+  },
+  {
+    "dataset": "6bba_eebc57a5",
+    "embryo": "6bba",
+    "nodes": 1026,
+    "edges": 989,
+    "estimated_nodes": 9347
+  },
+  {
+    "dataset": "6bba_ef7b4f7e",
+    "embryo": "6bba",
+    "nodes": 1234,
+    "edges": 1201,
+    "estimated_nodes": 6107
+  },
+  {
+    "dataset": "6bba_f17befbc",
+    "embryo": "6bba",
+    "nodes": 1078,
+    "edges": 1015,
+    "estimated_nodes": 24963
+  },
+  {
+    "dataset": "6bba_f1fde7e0",
+    "embryo": "6bba",
+    "nodes": 476,
+    "edges": 446,
+    "estimated_nodes": 9040
+  },
+  {
+    "dataset": "6bba_f20478e9",
+    "embryo": "6bba",
+    "nodes": 1003,
+    "edges": 963,
+    "estimated_nodes": 5973
+  },
+  {
+    "dataset": "6bba_f4ae811c",
+    "embryo": "6bba",
+    "nodes": 1001,
+    "edges": 965,
+    "estimated_nodes": 8903
+  },
+  {
+    "dataset": "6bba_f8ffd5e7",
+    "embryo": "6bba",
+    "nodes": 389,
+    "edges": 370,
+    "estimated_nodes": 29540
+  },
+  {
+    "dataset": "6bba_fbc898dc",
+    "embryo": "6bba",
+    "nodes": 655,
+    "edges": 639,
+    "estimated_nodes": 4889
+  },
+  {
+    "dataset": "6bba_fc516dc6",
+    "embryo": "6bba",
+    "nodes": 788,
+    "edges": 762,
+    "estimated_nodes": 7866
+  },
+  {
+    "dataset": "6bba_fc5f39dc",
+    "embryo": "6bba",
+    "nodes": 471,
+    "edges": 458,
+    "estimated_nodes": 14020
+  },
+  {
+    "dataset": "6bba_fc83837d",
+    "embryo": "6bba",
+    "nodes": 957,
+    "edges": 923,
+    "estimated_nodes": 13087
+  },
+  {
+    "dataset": "6bba_fe670320",
+    "embryo": "6bba",
+    "nodes": 716,
+    "edges": 680,
+    "estimated_nodes": 10836
+  }
+]
